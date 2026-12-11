@@ -1,0 +1,13 @@
+[project]
+name = "edu-nebius-media-studio-notebooks"
+version = "0.1.0"
+description = "Notebooks and agent code for Module 2 and later (one environment for the repo, like the course)"
+requires-python = ">=3.12"
+dependencies = [
+    "ipykernel>=7.4.0",
+    "nebius-serverless>=0.2.1,<0.3",
+    "pillow>=13.0.0",
+    "pydantic-ai>=2.79.0",
+    "python-dotenv>=1.2.4",
+    "requests>=2.34.2",
+]

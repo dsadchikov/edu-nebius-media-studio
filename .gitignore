@@ -14,10 +14,15 @@ CLAUDE.md
 .codex/
 # environments and caches
 .venv/
-uv.lock
+# uv.lock: the root lock is committed (like the course); the Module 1 Job tools stay unlocked
+01-consistent-media-generation-on-serverless-gpus/uv.lock
 __pycache__/
 *.pyc
 .DS_Store
 ._*
 *.zip
 *.tgz
+# notebook and run artefacts (keep selected results in results/ folders instead)
+out/
+runs/
+.ipynb_checkpoints/
