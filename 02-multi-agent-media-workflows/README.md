@@ -13,6 +13,8 @@ Lesson notebooks and Homework 2 of the DataTalksClub course
 
 Changes against the course notebooks are marked `changed:hw2`.
 
+Post about Homework 2: [Ask a judge before you pay for the video: agents that start their own GPUs](https://medium.com/@dsadchikov_73673/ask-a-judge-before-you-pay-for-the-video-agents-that-start-their-own-gpus-0fde00337cea) (Medium).
+
 ## Credits and license
 
 The code, notebooks and `assets/judge-fixtures/` are copied from
